@@ -21,7 +21,11 @@ h1,h2,.year{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;t
 h1{font-size:clamp(2.2rem,5vw,3.1rem);letter-spacing:-.01em}
 h2{font-size:1.9rem;margin-bottom:20px}
 p{margin:0 0 14px}.lead{margin-bottom:4px}.more{margin-left:12px}.pair{white-space:nowrap}ul{margin:0 0 18px;padding-left:22px}li{margin-bottom:4px}li::marker{color:var(--cu)}
-nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:14px 0}nav a{padding:8px 0;color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+nav{display:flex;flex-wrap:wrap;gap:0 28px;padding:14px 0}nav a,summary{padding:8px 0;color:var(--ink);text-decoration:none;cursor:pointer}nav a:hover,summary:hover{text-decoration:underline}
+details{position:relative}summary{list-style:none;white-space:nowrap}summary::-webkit-details-marker{display:none}
+summary::after{content:"";display:inline-block;width:7px;height:7px;margin-left:8px;border:solid var(--cu);border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}details[open] summary::after{transform:translateY(1px) rotate(225deg)}
+details div{position:absolute;z-index:5;left:-14px;top:100%;min-width:200px;padding:6px 0;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(27,42,38,.14)}details div a{display:block;padding:9px 14px}details div a:hover{background:#eef6f2}
+[id]{scroll-margin-top:20px}
 .intro{display:grid;grid-template-columns:1fr 380px;gap:44px;align-items:center;padding:28px 0 0}
 .intro img{width:100%;height:auto;border-radius:6px;display:block}
 .intro h1{margin-bottom:18px}
@@ -50,7 +54,11 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
 </head>
 <body>
 <header class="wrap">
-  <nav aria-label="Sections"><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Sections">
+    <details name="menu"><summary>Research</summary><div><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#experience">Experience</a></div></details>
+    <details name="menu"><summary>Outside Research</summary><div><a href="#stemscribe">StemScribe</a><a href="#industry">Process engineering</a></div></details>
+    <a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
   <div class="intro">
     <div>
       <h1>Manish Sharma Timilsina</h1>
@@ -164,24 +172,28 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
     <h2>Projects</h2>
     <p><b><a href="https://github.com/manishsharmatimilsina/AuditSTEM">AuditSTEM</a>.</b> Finds atomic defects in electron microscope images without measuring every pixel. Built for the Machine Learning for Microscopy Hackathon. <span class="pair"><a href="https://auditstem.159-65-240-114.sslip.io">Live demo</a> <a class="more" href="https://youtu.be/gg7Yke3ap-U">Video</a></span></p>
     <p><b><a href="https://github.com/manishsharmatimilsina/Probabilistic_Pourbaix_Diagram">Probabilistic Pourbaix diagrams</a>.</b> Python notebooks for speciation and Pourbaix diagrams of nickel with ammonia and citrate, including the Monte Carlo runs.</p>
-    <p><b><a href="https://github.com/manishsharmatimilsina/stemscribe">StemScribe</a>.</b> A web platform that helps students give and use structured feedback on STEM writing. AI suggests the edits and the student decides what to change. Built with Aimma Shahzad and Akshara Suresh; I was the technical lead. <span class="pair"><a href="http://159.65.240.114:1005/">Live site</a> <a class="more" href="https://youtu.be/4G2T3ng0FEw">Video</a></span></p>
   </section>
 
-  <section id="background">
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="job"><time>2025 to now</time><div><h4>Postgraduate Researcher, Imperial College London</h4><p>Electrochemical modelling, including probabilistic Pourbaix diagrams with complexing agents</p></div></div>
+    <div class="job"><time>2023 to 2025</time><div><h4>Graduate Student Researcher, Kookmin University, Seoul</h4><p>Designed and made thermo-redox responsive polymers for thermogalvanic cells</p></div></div>
+    <div class="job"><time>Dec 2022 to Mar 2023</time><div><h4>Intern Researcher, Indian Institute of Technology Madras</h4><p>COMSOL modelling of biomass pyrolysis and machine learning for co-pyrolysis yields</p></div></div>
+    <div class="job"><time>Jun to Nov 2022</time><div><h4>Intern Researcher, Green Hydrogen Lab, Kathmandu University</h4><p>Aspen Plus techno-economic study of green urea production in Nepal</p></div></div>
+  </section>
+  <section id="outside">
+    <h2>Outside research</h2>
+    <p id="stemscribe"><b><a href="https://github.com/manishsharmatimilsina/stemscribe">StemScribe</a>.</b> A web platform that helps students give and use structured feedback on STEM writing. AI suggests the edits and the student decides what to change. Built with Aimma Shahzad and Akshara Suresh; I was the technical lead. <span class="pair"><a href="http://159.65.240.114:1005/">Live site</a> <a class="more" href="https://youtu.be/4G2T3ng0FEw">Video</a></span></p>
+    <div class="job" id="industry"><time>Mar to Sep 2023</time><div><h4>Junior Process Engineer, CGC Capital-Gain Consultants, Berlin</h4><p>Built exercises for a process simulation course in DWSIM</p></div></div>
+  </section>
+
+  <section id="education">
     <h2>Education</h2>
     <div class="job"><time>2025 to now</time><div><h4>PhD in Chemical Engineering, Imperial College London</h4><p>Full scholarship, EPSRC CDT in Green Industrial Futures</p></div></div>
     <div class="job"><time>2023 to 2025</time><div><h4>Master's in Nano Chemistry, Kookmin University, South Korea</h4><p>GPA 4.41/4.5, full scholarship</p></div></div>
     <div class="job"><time>2018 to 2023</time><div><h4>Bachelor of Chemical Engineering, Kathmandu University, Nepal</h4><p>CGPA 3.95/4.0, top of the department</p></div></div>
   </section>
-  <section>
-    <h2>Experience</h2>
-    <div class="job"><time>2025 to now</time><div><h4>Postgraduate Researcher, Imperial College London</h4><p>Electrochemical modelling, including probabilistic Pourbaix diagrams with complexing agents</p></div></div>
-    <div class="job"><time>2023 to 2025</time><div><h4>Graduate Student Researcher, Kookmin University, Seoul</h4><p>Designed and made thermo-redox responsive polymers for thermogalvanic cells</p></div></div>
-    <div class="job"><time>Mar to Sep 2023</time><div><h4>Junior Process Engineer, CGC Capital-Gain Consultants, Berlin</h4><p>Built exercises for a process simulation course in DWSIM</p></div></div>
-    <div class="job"><time>Dec 2022 to Mar 2023</time><div><h4>Intern Researcher, Indian Institute of Technology Madras</h4><p>COMSOL modelling of biomass pyrolysis and machine learning for co-pyrolysis yields</p></div></div>
-    <div class="job"><time>Jun to Nov 2022</time><div><h4>Intern Researcher, Green Hydrogen Lab, Kathmandu University</h4><p>Aspen Plus techno-economic study of green urea production in Nepal</p></div></div>
-  </section>
-  <section>
+  <section id="awards">
     <h2>Awards and skills</h2>
     <p class="lead"><b>Scholarships</b></p>
     <ul>
@@ -203,6 +215,12 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
 <dialog id="zoom" aria-label="Enlarged picture"><img alt=""><form method="dialog"><button>Close</button></form></dialog>
 <script>
 (function(){
+  // Menus: close after choosing, clicking elsewhere, or pressing Escape
+  var menus=document.querySelectorAll('nav details');
+  function shut(not){menus.forEach(function(m){if(m!==not)m.open=false})}
+  document.addEventListener('click',function(e){var m=e.target.closest('nav details');shut(m&&!e.target.closest('a')?m:null)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')menus.forEach(function(m){if(m.open){m.open=false;m.firstElementChild.focus()}})});
+
   // Enlarge a graphical abstract
   var z=document.getElementById('zoom'),zi=z.querySelector('img');
   document.querySelectorAll('[data-zoom]').forEach(function(a){a.addEventListener('click',function(e){if(!z.showModal)return;e.preventDefault();zi.src=a.href;zi.alt=a.firstElementChild.alt;z.showModal()})});
