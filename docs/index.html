@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manish Sharma Timilsina | Electrochemistry, Imperial College London</title>
+<meta name="description" content="Manish Sharma Timilsina is a PhD researcher at Imperial College London working on CO₂ electroreduction, Pourbaix diagrams and thermogalvanic cells.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f7a5c'/%3E%3Cpath d='M9 5v20M23 5v20' stroke='%23fff' stroke-width='4'/%3E%3Cpath d='M5 16h22v11H5z' fill='%23d5ecdf' fill-opacity='.55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=Spectral:wght@500;600&display=swap">
+<style>
+:root{--ink:#1b2a26;--soft:#50605a;--line:#d8e0dc;--ni:#1f7a5c;--cu:#b4562b;--bath:#d5ecdf;--serif:Spectral,Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 "IBM Plex Sans","Segoe UI",sans-serif}
+a{color:var(--ni);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{color:var(--cu)}
+:focus-visible{outline:3px solid var(--cu);outline-offset:3px}
+.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
+h1,h2,.year{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5vw,3.1rem);letter-spacing:-.01em}
+h2{font-size:1.9rem;margin-bottom:20px}
+p{margin:0 0 14px}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:14px 0}nav a{padding:8px 0;color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+.intro{display:grid;grid-template-columns:1fr 380px;gap:44px;align-items:center;padding:28px 0 40px}
+.intro img{width:100%;height:auto;border-radius:6px;display:block}
+.intro h1{margin-bottom:18px}
+.me{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:20px}
+.cell{background:#eef6f2;border-block:1px solid var(--line)}
+.cell .wrap{padding-block:30px 26px}
+.cell svg{display:block;width:100%;height:auto}
+.cell svg text{font-family:"IBM Plex Sans","Segoe UI",sans-serif;fill:var(--ink)}
+.volt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:14px}
+.volt label{font-weight:600}.volt input{flex:1 1 200px;accent-color:var(--cu);height:32px}
+.volt output{font-variant-numeric:tabular-nums;min-width:4em}
+.cell small{display:block;color:var(--soft);font-size:15px;margin-top:6px}
+section{padding:60px 0 0}
+.asof{color:var(--soft);font-size:15px}
+.year{font-size:1.4rem;padding:26px 0 2px}
+.paper,.job{display:grid;grid-template-columns:270px 1fr;gap:28px;padding:22px 0;border-top:1px solid var(--line)}
+.year+.paper,.job:first-of-type{border-top:0}
+.pic{display:block;border:1px solid var(--line);border-radius:4px;padding:6px;align-self:start;background:#fff}
+a.pic{cursor:zoom-in}a.pic:hover{border-color:var(--ni)}
+.pic img,.pic svg{display:block;width:100%;height:auto;max-height:200px;object-fit:contain}
+h4{margin:0 0 6px;font-size:1.08rem;line-height:1.4;font-weight:600}h4 a{color:var(--ink);text-decoration:none}h4 a:hover{text-decoration:underline}
+.paper p{margin-bottom:5px}.authors,.venue{font-size:16px}.authors{color:var(--soft)}.authors b{color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:2px 20px;font-size:16px}.links span{color:var(--soft)}
+.job{grid-template-columns:170px 1fr;padding:14px 0}.job time{color:var(--soft)}.job h4,.job p{margin:0}
+.cv{display:block;width:100%;height:auto;margin-top:8px}
+footer{margin-top:72px;background:var(--ink);color:#e6efea}footer .wrap{padding-block:40px}footer a{color:#a9dcc5}footer a:hover{color:#f0b394}
+footer h2{margin-bottom:12px}
+dialog{border:0;border-radius:6px;padding:12px;max-width:min(1200px,94vw);background:#fff}dialog::backdrop{background:rgba(15,25,22,.75)}
+dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog button{display:block;margin:10px 0 0 auto;font:inherit;padding:8px 18px;border:1px solid var(--ink);background:#fff;border-radius:4px;cursor:pointer}
+@media(max-width:720px){.wrap{padding-inline:18px}.intro{grid-template-columns:1fr;gap:22px;padding-top:8px}.intro img{order:-1}
+.paper{grid-template-columns:1fr;gap:14px}.job{grid-template-columns:1fr;gap:0}section{padding-top:46px}.wide{display:none}}
+@media(min-width:721px){.narrow{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <nav aria-label="Sections"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+  <div class="intro">
+    <div>
+      <h1>Manish Sharma Timilsina</h1>
+      <p>I'm a chemical engineer from Nepal and a PhD researcher at <b>Imperial College London</b>, in the electrochemical systems laboratory and the EPSRC Centre for Doctoral Training in Green Industrial Futures. My supervisors are Anna Hankin and Ifan Stephens.</p>
+      <p>I use electricity to turn carbon dioxide into longer-chain hydrocarbons, and I build models that show how far the thermodynamics can be trusted.</p>
+      <div class="me"><a href="https://scholar.google.com/citations?user=AHLDlwQAAAAJ">Google Scholar</a><a href="https://www.linkedin.com/in/manish-sharma-timilsina/">LinkedIn</a><a href="https://github.com/manishsharmatimilsina">GitHub</a><a href="mailto:m.sharma-timilsina25@imperial.ac.uk">Email</a></div>
+    </div>
+    <img src="assets/manish.jpg" width="1000" height="1000" alt="Manish Sharma Timilsina beside a research poster, Electrodeposition of Nickel-Based Catalysts for Electrochemical CO₂ Reduction">
+  </div>
+</header>
+
+<div class="cell"><div class="wrap">
+  <svg id="cell" viewBox="0 0 900 330" role="img" aria-label="An electrolysis cell. Electrons flow through the wire from the anode to the cathode. Carbon dioxide becomes hydrocarbons at the nickel-based cathode and water becomes oxygen at the anode.">
+    <path d="M330 92V34H420M480 34H570V92" fill="none" stroke="#1b2a26" stroke-width="3"/>
+    <rect x="420" y="14" width="60" height="40" rx="4" fill="#fff" stroke="#1b2a26" stroke-width="3"/><text x="434" y="41" font-size="22">−</text><text x="455" y="41" font-size="22">+</text>
+    <path d="M230 122H670V300a14 14 0 0 1-14 14H244a14 14 0 0 1-14-14Z" fill="#d5ecdf"/>
+    <path d="M230 84V300a14 14 0 0 0 14 14H656a14 14 0 0 0 14-14V84" fill="none" stroke="#1b2a26" stroke-width="3"/>
+    <path d="M450 100V312" stroke="#50605a" stroke-width="4" stroke-dasharray="10 5"/>
+    <rect x="319" y="88" width="22" height="196" rx="2" fill="#1f7a5c"/><rect x="559" y="88" width="22" height="196" rx="2" fill="#6d7672"/>
+    <g id="bub"></g><g id="els"></g>
+    <g class="wide" font-size="17"><text x="206" y="150" text-anchor="end" font-weight="600">Cathode</text><text x="206" y="178" text-anchor="end">Ni with Co, Cu or Mo</text><text x="206" y="206" text-anchor="end">CO₂ + H₂O + e⁻ →</text><text x="206" y="230" text-anchor="end">hydrocarbons + OH⁻</text>
+    <text x="694" y="150" font-weight="600">Anode</text><text x="694" y="178">2H₂O →</text><text x="694" y="202">O₂ + 4H⁺ + 4e⁻</text><text x="462" y="304" font-size="15">membrane</text></g>
+  </svg>
+  <p class="narrow"><b>Left, cathode (Ni with Co, Cu or Mo):</b> CO₂ + H₂O + e⁻ → hydrocarbons + OH⁻<br><b>Right, anode:</b> 2H₂O → O₂ + 4H⁺ + 4e⁻</p>
+  <div class="volt"><label for="v">Cell voltage</label><input id="v" type="range" min="0.5" max="3.5" step="0.05" value="2.8"><output id="vo" for="v">2.80 V</output></div>
+  <small id="say" aria-live="polite">Illustration, not measured data. The cathode reaction is simplified and not balanced.</small>
+</div></div>
+
+<main class="wrap">
+  <section id="research">
+    <h2>Research</h2>
+    <p><b>CO₂ electroreduction.</b> I co-electrodeposit nickel-based catalysts with metals such as cobalt, copper and molybdenum to steer carbon dioxide towards longer-chain hydrocarbons, and I study how the carbon atoms couple on the surface.</p>
+    <p><b>Electrochemical thermodynamics.</b> Pourbaix diagrams are usually drawn with sharp lines, but the constants behind them vary. I propagate that variability so each boundary carries its uncertainty.</p>
+    <p><b>Thermogalvanic cells.</b> In my master's I made redox polymers that turn low-grade heat into electricity.</p>
+    <p><b>Process modelling and machine learning.</b> I have modelled pyrolysis, waste-to-methanol and fuel properties with data-driven models and Aspen Plus.</p>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <p class="asof">Select a picture to enlarge it. The full list is also on <a href="https://scholar.google.com/citations?user=AHLDlwQAAAAJ">Google Scholar</a>.</p>
+    <h3 class="year">2026</h3>
+    <article class="paper">
+      <a class="pic" href="assets/papers/pourbaix.jpg" data-zoom><img src="assets/papers/pourbaix-small.jpg" width="560" height="380" loading="lazy" alt="Graphical abstract: variability in thermodynamic constants is passed through a Monte Carlo model to give a nickel Pourbaix diagram with confidence regions"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1016/j.electacta.2026.149607">Probabilistic Pourbaix diagrams with complexing agents: a case study of an aqueous nickel–ammonia–citrate system</a></h4>
+        <p class="authors"><b>Manish Sharma Timilsina</b>, Isaac Holmes-Gentle, Ifan E. L. Stephens, Anna Hankin</p>
+        <p class="venue"><i>Electrochimica Acta</i> 576, 149607 (2026)</p>
+        <p class="links"><a href="https://doi.org/10.1016/j.electacta.2026.149607">Paper</a> <a href="https://doi.org/10.26434/chemrxiv.15003821/v1">Preprint</a> <a href="https://github.com/manishsharmatimilsina/Probabilistic_Pourbaix_Diagram">Code</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/vibrational.jpg" data-zoom><img src="assets/papers/vibrational-small.jpg" width="560" height="311" loading="lazy" alt="Graphical abstract: vibrational, phase transition and solvation entropy changes in a thermogalvanic cell with a ferrocene polymer"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1021/acsami.6c10143">Vibrational entropy and phase transition engineering: a synergistic approach to enhancing <i>n</i>-type thermogalvanic cells</a></h4>
+        <p class="authors"><b>Manish Sharma Timilsina</b>, Tauqir Ahmad, Gyeongeun Kim, Dandy Andhika Fatriaji, Sangbin Shin, Wonjoo Lee, Youngchang Yu, Dowon Ahn, Ju-Won Jeon</p>
+        <p class="venue"><i>ACS Applied Materials &amp; Interfaces</i> 18, 41773–41782 (2026)</p>
+        <p class="links"><a href="https://doi.org/10.1021/acsami.6c10143">Paper</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/thermogalvanic-review.jpg" data-zoom><img src="assets/papers/thermogalvanic-review-small.jpg" width="560" height="397" loading="lazy" alt="Figure: low-grade heat sources, six strategies for raising thermopower, and applications such as charging a phone and powering a sensor"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1016/j.susmat.2026.e02338">Thermogalvanic cells for low-grade heat harvesting: advances, challenges, and prospects</a></h4>
+        <p class="authors"><b>Manish Sharma Timilsina</b>, Wonjoo Lee, Youngchang Yu, Dowon Ahn, Ju-Won Jeon</p>
+        <p class="venue"><i>Sustainable Materials and Technologies</i> 50, e02338 (2026)</p>
+        <p class="links"><a href="https://doi.org/10.1016/j.susmat.2026.e02338">Paper</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/optics.jpg" data-zoom><img src="assets/papers/optics-small.jpg" width="560" height="322" loading="lazy" alt="Graphical abstract: a parabolic concentrator on a photoelectrochemical reactor, with indoor testing, outdoor testing, a seasonal model and life cycle assessment"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1039/d6ee01157h">Concentration without complexity: enhancing stationary photoelectrochemical reactor performance with wide-angle concentrating optics</a></h4>
+        <p class="authors">George H. Creasey, <b>Manish Sharma Timilsina</b>, Andreas Kafizas, Katie Shanks, Anna Hankin</p>
+        <p class="venue"><i>Energy &amp; Environmental Science</i> 19, 8613–8637 (2026)</p>
+        <p class="links"><a href="https://doi.org/10.1039/d6ee01157h">Paper</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/nanocarbon.jpg" data-zoom><img src="assets/papers/nanocarbon-small.jpg" width="560" height="560" loading="lazy" alt="Graphical abstract: a wheel of synthesis, properties, mechanisms, applications and future directions around new carbon materials"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1039/d5ta02567b">Advancement in nanocarbon-based thermoelectric materials: surface modification strategies, efficiency analysis, and applications</a></h4>
+        <p class="authors"><b>Manish Sharma Timilsina</b>, Zhiqi Zhu, Raunak Pandey, Jagdeep Singh, Oluwafunmilola Ola, Sumanta Sahoo, Iftikhar Hussain, Santosh K. Tiwari</p>
+        <p class="venue"><i>Journal of Materials Chemistry A</i> 14, 3813–3848 (2026)</p>
+        <p class="links"><a href="https://doi.org/10.1039/d5ta02567b">Paper</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/nanoplastics.jpg" data-zoom><img src="assets/papers/nanoplastics-small.jpg" width="560" height="257" loading="lazy" alt="Graphical abstract: plastics break into micro and nano fragments and move through soil, water and air into plants and sea life"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1002/advs.78717">Micro/nanoplastics: structural transformations, reactivity migration, and emerging separation strategies</a></h4>
+        <p class="authors">Subham Sarangi, <b>Manish Sharma Timilsina</b>, Anushree S. Bhat, Nannan Wang, Madhusudhana M. Devadiga, Luiz A. Ribeiro Junior, Yanqiu Zhu, Santosh K. Tiwari</p>
+        <p class="venue"><i>Advanced Science</i> e78717 (2026)</p>
+        <p class="links"><a href="https://doi.org/10.1002/advs.78717">Paper</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/vpsa.jpg" data-zoom><img src="assets/papers/vpsa-small.jpg" width="560" height="380" loading="lazy" alt="Graphical abstract: a two-stage adsorption process for oxygen, linked to a neural network and multi-objective optimisation"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1016/j.seppur.2026.138683">Machine learning-based surrogate modeling and multi-objective optimization of an energy-efficient two-stage VPSA process for high-purity oxygen production</a></h4>
+        <p class="authors">Ankit Belbase, Min-Seo Yun, <b>Manish Sharma Timilsina</b>, Eun-Uk Yu, Min-Kyeong Oh, Seong-Yun Bae, Gwon-Woo Lee, Jae-Hoon Jeon, Pil Rip Jeon, Sang-Jun Han, Shaukat Ali Mazari, Jong-Ho Moon</p>
+        <p class="venue"><i>Separation and Purification Technology</i> 402, 138683 (2026)</p>
+        <p class="links"><a href="https://doi.org/10.1016/j.seppur.2026.138683">Paper</a></p>
+      </div>
+    </article>
+    <h3 class="year">2024</h3>
+    <article class="paper">
+      <a class="pic" href="assets/papers/pyrolysis.jpg" data-zoom><img src="assets/papers/pyrolysis-small.jpg" width="560" height="229" loading="lazy" alt="Graphical abstract: biomass and plastic feedstocks, a pyrolysis reactor, ensemble models and the key findings"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1016/j.ecmx.2024.100783">Optimizing pyrolysis and co-pyrolysis of plastic and biomass using artificial intelligence</a></h4>
+        <p class="authors"><b>Manish Sharma Timilsina</b>, Yuvraj Chaudhary, Prikshya Bhattarai, Bibek Uprety, Dilip Khatiwada</p>
+        <p class="venue"><i>Energy Conversion and Management: X</i> 24, 100783 (2024)</p>
+        <p class="links"><a href="https://doi.org/10.1016/j.ecmx.2024.100783">Paper</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/methanol.jpg" data-zoom><img src="assets/papers/methanol-small.jpg" width="560" height="229" loading="lazy" alt="Graphical abstract: gasification data, machine learning, Aspen Plus simulation and economic analysis"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1016/j.renene.2024.120574">Syngas composition analysis for waste to methanol production: techno-economic assessment using machine learning and Aspen Plus</a></h4>
+        <p class="authors"><b>Manish Sharma Timilsina</b>, Yuvraj Chaudhary, Aman Kumar Shah, Sunil Prasad Lohani, Ramchandra Bhandari, Bibek Uprety</p>
+        <p class="venue"><i>Renewable Energy</i> 228, 120574 (2024)</p>
+        <p class="links"><a href="https://doi.org/10.1016/j.renene.2024.120574">Paper</a></p>
+      </div>
+    </article>
+    <article class="paper">
+      <a class="pic" href="assets/papers/hhv.jpg" data-zoom><img src="assets/papers/hhv-small.jpg" width="560" height="303" loading="lazy" alt="Graphical abstract: the workflow from raw data to trained models, cross-validation and SHAP analysis"></a>
+      <div>
+        <h4><a href="https://doi.org/10.1016/j.fuel.2023.129573">Prediction of HHV of fuel by machine learning algorithm: interpretability analysis using Shapley Additive Explanations (SHAP)</a></h4>
+        <p class="authors"><b>Manish Sharma Timilsina</b>, Subhadip Sen, Bibek Uprety, Vashishtha B. Patel, Prateek Sharma, Pratik N. Sheth</p>
+        <p class="venue"><i>Fuel</i> 357, 129573 (2024)</p>
+        <p class="links"><a href="https://doi.org/10.1016/j.fuel.2023.129573">Paper</a></p>
+      </div>
+    </article>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p><b><a href="https://github.com/manishsharmatimilsina/AuditSTEM">AuditSTEM</a>.</b> Finds atomic defects in electron microscope images without measuring every pixel. Built for the Machine Learning for Microscopy Hackathon. <a href="https://auditstem.159-65-240-114.sslip.io">Live demo</a></p>
+    <p><b><a href="https://github.com/manishsharmatimilsina/Probabilistic_Pourbaix_Diagram">Probabilistic Pourbaix diagrams</a>.</b> Python notebooks for speciation and Pourbaix diagrams of nickel with ammonia and citrate, including the Monte Carlo runs.</p>
+  </section>
+
+  <section id="background">
+    <h2>Education</h2>
+    <div class="job"><time>2025 to now</time><div><h4>PhD in Chemical Engineering, Imperial College London</h4><p>Full scholarship, EPSRC CDT in Green Industrial Futures</p></div></div>
+    <div class="job"><time>2023 to 2025</time><div><h4>Master's in Nano Chemistry, Kookmin University, South Korea</h4><p>GPA 4.41/4.5, full scholarship</p></div></div>
+    <div class="job"><time>2018 to 2023</time><div><h4>Bachelor of Chemical Engineering, Kathmandu University, Nepal</h4><p>CGPA 3.95/4.0, top of the department</p></div></div>
+  </section>
+  <section>
+    <h2>Experience</h2>
+    <div class="job"><time>2025 to now</time><div><h4>Postgraduate Researcher, Imperial College London</h4><p>Electrochemical modelling, including probabilistic Pourbaix diagrams with complexing agents</p></div></div>
+    <div class="job"><time>2023 to 2025</time><div><h4>Graduate Student Researcher, Kookmin University, Seoul</h4><p>Designed and made thermo-redox responsive polymers for thermogalvanic cells</p></div></div>
+    <div class="job"><time>Mar to Sep 2023</time><div><h4>Junior Process Engineer, CGC Capital-Gain Consultants, Berlin</h4><p>Built exercises for a process simulation course in DWSIM</p></div></div>
+    <div class="job"><time>Dec 2022 to Mar 2023</time><div><h4>Intern Researcher, Indian Institute of Technology Madras</h4><p>COMSOL modelling of biomass pyrolysis and machine learning for co-pyrolysis yields</p></div></div>
+    <div class="job"><time>Jun to Nov 2022</time><div><h4>Intern Researcher, Green Hydrogen Lab, Kathmandu University</h4><p>Aspen Plus techno-economic study of green urea production in Nepal</p></div></div>
+  </section>
+  <section>
+    <h2>Awards and skills</h2>
+    <p><b>Scholarships.</b> Departmental Scholarship, Imperial College London (2025). Excellent Researcher Scholarship, Kookmin University (2023). Brain Korea (BK21) Scholarship (2023). Topper Scholarships in 5 of 8 semesters, Kathmandu University (2018 to 2023).</p>
+    <p><b>Tools.</b> Python, machine learning, Aspen Plus, Aspen HYSYS, DWSIM, COMSOL Multiphysics.</p>
+  </section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <p>I'm glad to hear from people working on electrolysis, thermodynamic modelling or energy in Nepal.</p>
+  <p><a href="mailto:m.sharma-timilsina25@imperial.ac.uk">m.sharma-timilsina25@imperial.ac.uk</a></p>
+</div></footer>
+
+<dialog id="zoom" aria-label="Enlarged picture"><img alt=""><form method="dialog"><button>Close</button></form></dialog>
+<script>
+(function(){
+  // Enlarge a graphical abstract
+  var z=document.getElementById('zoom'),zi=z.querySelector('img');
+  document.querySelectorAll('[data-zoom]').forEach(function(a){a.addEventListener('click',function(e){if(!z.showModal)return;e.preventDefault();zi.src=a.href;zi.alt=a.firstElementChild.alt;z.showModal()})});
+  z.addEventListener('click',function(e){if(e.target===z)z.close()});
+
+  // The cell: current rises once the voltage passes the onset (illustration only)
+  var NS='http://www.w3.org/2000/svg',bub=document.getElementById('bub'),els=document.getElementById('els'),v=document.getElementById('v'),vo=document.getElementById('vo'),say=document.getElementById('say');
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches,B=[],E=[],rate=0,shown=null;
+  function add(p,t,o){var n=document.createElementNS(NS,t);for(var k in o)n.setAttribute(k,o[k]);p.appendChild(n);return n}
+  for(var i=0;i<44;i++){var c=i%2===0;B.push({c:c,s:(i*37%100)/100,r:2.5+(i*7%5),x:(c?(i%4?346:314):(i%4===1?586:554))+(i*13%9)-4,n:add(bub,'circle',{fill:'#fff',stroke:c?'#1f7a5c':'#50605a','stroke-width':1.4})})}
+  for(i=0;i<9;i++){var g=add(els,'g',{});add(g,'circle',{r:8,fill:'#b4562b'});var t=add(g,'text',{'text-anchor':'middle',y:4.5,'font-size':15,'font-weight':600});t.textContent='−';t.style.fill='#fff';E.push(g)}
+  function wire(d){ // from anode (right), through the supply, to the cathode (left)
+    if(d<58)return[570,92-d];d-=58;if(d<240)return[570-d,34];return[330,34+d-240]}
+  function set(){var x=+v.value;rate=x<1.7?0:1-Math.exp(-(x-1.7)/.8);vo.textContent=x.toFixed(2)+' V';var on=rate>0;if(on!==shown){shown=on;say.textContent=on?'Illustration, not measured data. The cathode reaction is simplified and not balanced.':'Below the onset voltage, almost no current flows. Raise the voltage to start the reaction.'}if(still)draw(0)}
+  var cell=document.getElementById('cell'),mq=matchMedia('(max-width:720px)');function fit(){cell.setAttribute('viewBox',mq.matches?'222 0 456 330':'0 0 900 330')}fit();mq.addEventListener('change',fit);
+  var ph=0,last=0;
+  function draw(dt){ph+=dt*rate;
+    B.forEach(function(b,i){var p=(ph*.32+b.s)%1,show=i/44<rate*1.05;b.n.setAttribute('cx',b.x+Math.sin(p*9+i)*3);b.n.setAttribute('cy',278-p*154);b.n.setAttribute('r',b.r*(.5+p*.6));b.n.setAttribute('opacity',show?(p>.92?(1-p)/.08:1):0)});
+    E.forEach(function(g,i){var d=(ph*110+i*356/9)%356,q=wire(d),hid=q[0]>412&&q[0]<488&&q[1]===34;g.setAttribute('transform','translate('+q+')');g.setAttribute('opacity',rate&&!hid?1:0)})}
+  function tick(t){draw(Math.min(.05,(t-last)/1000));last=t;requestAnimationFrame(tick)}
+  v.addEventListener('input',set);set();if(!still)requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

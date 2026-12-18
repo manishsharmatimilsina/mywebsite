@@ -1,2 +1,4 @@
-site_name: MST
+site_name: Manish Sharma Timilsina
+site_url: https://manishsharmatimilsina.github.io/mywebsite/
+# The whole site is one page: docs/index.html. Pictures are in docs/assets/.
 theme: material
