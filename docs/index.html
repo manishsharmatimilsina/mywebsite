@@ -22,18 +22,10 @@ h1{font-size:clamp(2.2rem,5vw,3.1rem);letter-spacing:-.01em}
 h2{font-size:1.9rem;margin-bottom:20px}
 p{margin:0 0 14px}
 nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:14px 0}nav a{padding:8px 0;color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
-.intro{display:grid;grid-template-columns:1fr 380px;gap:44px;align-items:center;padding:28px 0 40px}
+.intro{display:grid;grid-template-columns:1fr 380px;gap:44px;align-items:center;padding:28px 0 0}
 .intro img{width:100%;height:auto;border-radius:6px;display:block}
 .intro h1{margin-bottom:18px}
 .me{display:flex;flex-wrap:wrap;gap:4px 22px;margin-top:20px}
-.cell{background:#eef6f2;border-block:1px solid var(--line)}
-.cell .wrap{padding-block:30px 26px}
-.cell svg{display:block;width:100%;height:auto}
-.cell svg text{font-family:"IBM Plex Sans","Segoe UI",sans-serif;fill:var(--ink)}
-.volt{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:14px}
-.volt label{font-weight:600}.volt input{flex:1 1 200px;accent-color:var(--cu);height:32px}
-.volt output{font-variant-numeric:tabular-nums;min-width:4em}
-.cell small{display:block;color:var(--soft);font-size:15px;margin-top:6px}
 section{padding:60px 0 0}
 .asof{color:var(--soft);font-size:15px}
 .year{font-size:1.4rem;padding:26px 0 2px}
@@ -52,8 +44,7 @@ footer h2{margin-bottom:12px}
 dialog{border:0;border-radius:6px;padding:12px;max-width:min(1200px,94vw);background:#fff}dialog::backdrop{background:rgba(15,25,22,.75)}
 dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog button{display:block;margin:10px 0 0 auto;font:inherit;padding:8px 18px;border:1px solid var(--ink);background:#fff;border-radius:4px;cursor:pointer}
 @media(max-width:720px){.wrap{padding-inline:18px}.intro{grid-template-columns:1fr;gap:22px;padding-top:8px}.intro img{order:-1}
-.paper{grid-template-columns:1fr;gap:14px}.job{grid-template-columns:1fr;gap:0}section{padding-top:46px}.wide{display:none}}
-@media(min-width:721px){.narrow{display:none}}
+.paper{grid-template-columns:1fr;gap:14px}.job{grid-template-columns:1fr;gap:0}section{padding-top:46px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -70,23 +61,6 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
     <img src="assets/manish.jpg" width="1000" height="1000" alt="Manish Sharma Timilsina beside a research poster, Electrodeposition of Nickel-Based Catalysts for Electrochemical CO₂ Reduction">
   </div>
 </header>
-
-<div class="cell"><div class="wrap">
-  <svg id="cell" viewBox="0 0 900 330" role="img" aria-label="An electrolysis cell. Electrons flow through the wire from the anode to the cathode. Carbon dioxide becomes hydrocarbons at the nickel-based cathode and water becomes oxygen at the anode.">
-    <path d="M330 92V34H420M480 34H570V92" fill="none" stroke="#1b2a26" stroke-width="3"/>
-    <rect x="420" y="14" width="60" height="40" rx="4" fill="#fff" stroke="#1b2a26" stroke-width="3"/><text x="434" y="41" font-size="22">−</text><text x="455" y="41" font-size="22">+</text>
-    <path d="M230 122H670V300a14 14 0 0 1-14 14H244a14 14 0 0 1-14-14Z" fill="#d5ecdf"/>
-    <path d="M230 84V300a14 14 0 0 0 14 14H656a14 14 0 0 0 14-14V84" fill="none" stroke="#1b2a26" stroke-width="3"/>
-    <path d="M450 100V312" stroke="#50605a" stroke-width="4" stroke-dasharray="10 5"/>
-    <rect x="319" y="88" width="22" height="196" rx="2" fill="#1f7a5c"/><rect x="559" y="88" width="22" height="196" rx="2" fill="#6d7672"/>
-    <g id="bub"></g><g id="els"></g>
-    <g class="wide" font-size="17"><text x="206" y="150" text-anchor="end" font-weight="600">Cathode</text><text x="206" y="178" text-anchor="end">Ni with Co, Cu or Mo</text><text x="206" y="206" text-anchor="end">CO₂ + H₂O + e⁻ →</text><text x="206" y="230" text-anchor="end">hydrocarbons + OH⁻</text>
-    <text x="694" y="150" font-weight="600">Anode</text><text x="694" y="178">2H₂O →</text><text x="694" y="202">O₂ + 4H⁺ + 4e⁻</text><text x="462" y="304" font-size="15">membrane</text></g>
-  </svg>
-  <p class="narrow"><b>Left, cathode (Ni with Co, Cu or Mo):</b> CO₂ + H₂O + e⁻ → hydrocarbons + OH⁻<br><b>Right, anode:</b> 2H₂O → O₂ + 4H⁺ + 4e⁻</p>
-  <div class="volt"><label for="v">Cell voltage</label><input id="v" type="range" min="0.5" max="3.5" step="0.05" value="2.8"><output id="vo" for="v">2.80 V</output></div>
-  <small id="say" aria-live="polite">Illustration, not measured data. The cathode reaction is simplified and not balanced.</small>
-</div></div>
 
 <main class="wrap">
   <section id="research">
@@ -234,23 +208,6 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
   var z=document.getElementById('zoom'),zi=z.querySelector('img');
   document.querySelectorAll('[data-zoom]').forEach(function(a){a.addEventListener('click',function(e){if(!z.showModal)return;e.preventDefault();zi.src=a.href;zi.alt=a.firstElementChild.alt;z.showModal()})});
   z.addEventListener('click',function(e){if(e.target===z)z.close()});
-
-  // The cell: current rises once the voltage passes the onset (illustration only)
-  var NS='http://www.w3.org/2000/svg',bub=document.getElementById('bub'),els=document.getElementById('els'),v=document.getElementById('v'),vo=document.getElementById('vo'),say=document.getElementById('say');
-  var still=matchMedia('(prefers-reduced-motion: reduce)').matches,B=[],E=[],rate=0,shown=null;
-  function add(p,t,o){var n=document.createElementNS(NS,t);for(var k in o)n.setAttribute(k,o[k]);p.appendChild(n);return n}
-  for(var i=0;i<44;i++){var c=i%2===0;B.push({c:c,s:(i*37%100)/100,r:2.5+(i*7%5),x:(c?(i%4?346:314):(i%4===1?586:554))+(i*13%9)-4,n:add(bub,'circle',{fill:'#fff',stroke:c?'#1f7a5c':'#50605a','stroke-width':1.4})})}
-  for(i=0;i<9;i++){var g=add(els,'g',{});add(g,'circle',{r:8,fill:'#b4562b'});var t=add(g,'text',{'text-anchor':'middle',y:4.5,'font-size':15,'font-weight':600});t.textContent='−';t.style.fill='#fff';E.push(g)}
-  function wire(d){ // from anode (right), through the supply, to the cathode (left)
-    if(d<58)return[570,92-d];d-=58;if(d<240)return[570-d,34];return[330,34+d-240]}
-  function set(){var x=+v.value;rate=x<1.7?0:1-Math.exp(-(x-1.7)/.8);vo.textContent=x.toFixed(2)+' V';var on=rate>0;if(on!==shown){shown=on;say.textContent=on?'Illustration, not measured data. The cathode reaction is simplified and not balanced.':'Below the onset voltage, almost no current flows. Raise the voltage to start the reaction.'}if(still)draw(0)}
-  var cell=document.getElementById('cell'),mq=matchMedia('(max-width:720px)');function fit(){cell.setAttribute('viewBox',mq.matches?'222 0 456 330':'0 0 900 330')}fit();mq.addEventListener('change',fit);
-  var ph=0,last=0;
-  function draw(dt){ph+=dt*rate;
-    B.forEach(function(b,i){var p=(ph*.32+b.s)%1,show=i/44<rate*1.05;b.n.setAttribute('cx',b.x+Math.sin(p*9+i)*3);b.n.setAttribute('cy',278-p*154);b.n.setAttribute('r',b.r*(.5+p*.6));b.n.setAttribute('opacity',show?(p>.92?(1-p)/.08:1):0)});
-    E.forEach(function(g,i){var d=(ph*110+i*356/9)%356,q=wire(d),hid=q[0]>412&&q[0]<488&&q[1]===34;g.setAttribute('transform','translate('+q+')');g.setAttribute('opacity',rate&&!hid?1:0)})}
-  function tick(t){draw(Math.min(.05,(t-last)/1000));last=t;requestAnimationFrame(tick)}
-  v.addEventListener('input',set);set();if(!still)requestAnimationFrame(tick);
 })();
 </script>
 </body>
