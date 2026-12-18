@@ -20,7 +20,7 @@ a{color:var(--ni);text-underline-offset:3px;text-decoration-thickness:1px}a:hove
 h1,h2,.year{font-family:var(--serif);font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
 h1{font-size:clamp(2.2rem,5vw,3.1rem);letter-spacing:-.01em}
 h2{font-size:1.9rem;margin-bottom:20px}
-p{margin:0 0 14px}
+p{margin:0 0 14px}.lead{margin-bottom:4px}ul{margin:0 0 18px;padding-left:22px}li{margin-bottom:4px}li::marker{color:var(--cu)}
 nav{display:flex;flex-wrap:wrap;gap:0 24px;padding:14px 0}nav a{padding:8px 0;color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
 .intro{display:grid;grid-template-columns:1fr 380px;gap:44px;align-items:center;padding:28px 0 0}
 .intro img{width:100%;height:auto;border-radius:6px;display:block}
@@ -50,7 +50,7 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
 </head>
 <body>
 <header class="wrap">
-  <nav aria-label="Sections"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Sections"><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
   <div class="intro">
     <div>
       <h1>Manish Sharma Timilsina</h1>
@@ -63,14 +63,6 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
 </header>
 
 <main class="wrap">
-  <section id="research">
-    <h2>Research</h2>
-    <p><b>CO₂ electroreduction.</b> I co-electrodeposit nickel-based catalysts with metals such as cobalt, copper and molybdenum to steer carbon dioxide towards longer-chain hydrocarbons, and I study how the carbon atoms couple on the surface.</p>
-    <p><b>Electrochemical thermodynamics.</b> Pourbaix diagrams are usually drawn with sharp lines, but the constants behind them vary. I propagate that variability so each boundary carries its uncertainty.</p>
-    <p><b>Thermogalvanic cells.</b> In my master's I made redox polymers that turn low-grade heat into electricity.</p>
-    <p><b>Process modelling and machine learning.</b> I have modelled pyrolysis, waste-to-methanol and fuel properties with data-driven models and Aspen Plus.</p>
-  </section>
-
   <section id="publications">
     <h2>Publications</h2>
     <p class="asof">Select a picture to enlarge it. The full list is also on <a href="https://scholar.google.com/citations?user=AHLDlwQAAAAJ">Google Scholar</a>.</p>
@@ -190,7 +182,13 @@ dialog img{display:block;max-width:100%;max-height:78vh;margin:auto}dialog butto
   </section>
   <section>
     <h2>Awards and skills</h2>
-    <p><b>Scholarships.</b> Departmental Scholarship, Imperial College London (2025). Excellent Researcher Scholarship, Kookmin University (2023). Brain Korea (BK21) Scholarship (2023). Topper Scholarships in 5 of 8 semesters, Kathmandu University (2018 to 2023).</p>
+    <p class="lead"><b>Scholarships</b></p>
+    <ul>
+      <li>Departmental Scholarship, Imperial College London (2025)</li>
+      <li>Excellent Researcher Scholarship, Kookmin University (2023)</li>
+      <li>Brain Korea (BK21) Scholarship (2023)</li>
+      <li>Topper Scholarships in 5 of 8 semesters, Kathmandu University (2018 to 2023)</li>
+    </ul>
     <p><b>Tools.</b> Python, machine learning, Aspen Plus, Aspen HYSYS, DWSIM, COMSOL Multiphysics.</p>
   </section>
 </main>
